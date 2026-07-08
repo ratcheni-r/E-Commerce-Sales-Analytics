@@ -114,3 +114,5 @@ You can download the dataset and run the Python scripts in this repository to re
 Brazilian E-Commerce Public Dataset by Olist (Kaggle)
 
 End-to-End E-Commerce Sales Analytics Dashboard
+<img width="1920" height="1080" alt="DASHBOARD E-COMMERCE" src="https://github.com/user-attachments/assets/e1bde556-ca39-4021-86b5-169703281c71" />
+
