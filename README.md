@@ -1,4 +1,4 @@
-# E-Commerce Sales Analysis Using Python,SQL and Power BI
+# E-Commerce Sales Analysis using Python,SQL and Power BI
 
 ## Overview
 
